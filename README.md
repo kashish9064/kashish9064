@@ -1,16 +1,71 @@
-## Hi there 👋
+# Kashish Kedia
 
-<!--
-**kashish9064/kashish9064** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Analyst with experience in financial reconciliation, MIS reporting, SQL analytics, and dashboard development.
 
-Here are some ideas to get you started:
+Currently focused on building analytical projects using Excel, MySQL, and Power BI with an interest in Finance Analytics and Business Intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Skills
+
+### Data Analytics
+- Advanced Excel
+- SQL (MySQL)
+- Power BI
+- Data Cleaning
+- KPI Analysis
+- Exploratory Data Analysis
+
+### Finance & Reporting
+- Financial Reconciliation
+- MIS Reporting
+- Data Validation
+- Audit Support
+- Process Analysis
+
+### Tools
+- Excel
+- MySQL
+- Power BI
+- Tally ERP
+- PowerPoint
+
+---
+
+## Featured Projects
+
+| Project | Description | Tools |
+|---|---|---|
+| Sales Analytics Dashboard | End-to-end sales analytics project analyzing multi-year revenue trends, product performance, and business KPIs | Excel, MySQL, Power BI |
+| Financial Payment Reconciliation Analysis | Built reconciliation models to validate transactions, identify missing invoices, and improve audit readiness | Advanced Excel |
+| Operational KPI Analytics | Analyzed operational KPIs using SQL queries, joins, and aggregations to identify anomalies and reporting inefficiencies | MySQL |
+| User Engagement Analytics | Segmented inactive user cohorts and analyzed engagement patterns using SQL | MySQL |
+
+---
+
+## Current Focus
+
+- Advanced SQL
+- Power BI Data Modeling
+- DAX
+- Financial Analytics
+- Business Intelligence
+
+---
+## Github Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kashish9064&show_icons=true)
+
+---
+
+## Top Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kashish9064&layout=compact)
+
+---
+
+## Connect
+
+LinkedIn: [linkedin.com/in/kashish-kedia](YOUR_LINKEDIN_LINK)
+
+Email: kediakashish22@gmail.com
