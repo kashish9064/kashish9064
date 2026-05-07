@@ -1,8 +1,6 @@
 # Kashish Kedia
 
-Aspiring Data Analyst with experience in financial reconciliation, MIS reporting, SQL analytics, and dashboard development.
-
-Currently focused on building analytical projects using Excel, MySQL, and Power BI with an interest in Finance Analytics and Business Intelligence.
+Data Analyst with hands-on experience in financial reconciliation, data validation, and MIS reporting. Delivered end-to-end analytics across 5,000+ transactions with measurable impact on reporting accuracy and process efficiency. Proficient in Advanced Excel, MySQL, and Power BI. Adept at building dashboards, automating workflows, and translating raw data into actionable business insights.
 
 ---
 
@@ -39,7 +37,6 @@ Currently focused on building analytical projects using Excel, MySQL, and Power 
 | Sales Analytics Dashboard | End-to-end sales analytics project analyzing multi-year revenue trends, product performance, and business KPIs | Excel, MySQL, Power BI |
 | Financial Payment Reconciliation Analysis | Built reconciliation models to validate transactions, identify missing invoices, and improve audit readiness | Advanced Excel |
 | Operational KPI Analytics | Analyzed operational KPIs using SQL queries, joins, and aggregations to identify anomalies and reporting inefficiencies | MySQL |
-| User Engagement Analytics | Segmented inactive user cohorts and analyzed engagement patterns using SQL | MySQL |
 
 ---
 
