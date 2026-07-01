@@ -43,17 +43,6 @@ Excel · Power Query · MySQL · Power BI · Tally ERP · SAP · PowerPoint
 - Business Intelligence
 
 ---
-## GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kashish9064&show_icons=true&theme=default&hide_border=true)
-
----
-
-## Top Languages
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kashish9064&layout=compact&theme=default&hide_border=true)
----
-
 ## Connect
 
 LinkedIn: [linkedin.com/in/kashish-kedia](YOUR_LINKEDIN_LINK)
