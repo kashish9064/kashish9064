@@ -1,32 +1,26 @@
 # Kashish Kedia
 
-Data Analyst with hands-on experience in financial reconciliation, data validation, and MIS reporting. Delivered end-to-end analytics across 5,000+ transactions with measurable impact on reporting accuracy and process efficiency. Proficient in Advanced Excel, MySQL, and Power BI. Adept at building dashboards, automating workflows, and translating raw data into actionable business insights.
+Finance & Business Analyst with hands-on experience in financial reconciliation, MIS reporting, and data-driven decision support — gained through a client engagement with Zepto and self-directed analytics projects. Skilled in turning raw financial and operational data into dashboards and insights that drive accuracy, efficiency, and faster decision-making. Proficient in Advanced Excel, MySQL, and Power BI.
 
 ---
 
 ## Skills
 
-### Data Analytics
-- Advanced Excel
-- SQL (MySQL)
-- Power BI
-- Data Cleaning
-- KPI Analysis
-- Exploratory Data Analysis
-
-### Finance & Reporting
+### Finance & Business Analysis
 - Financial Reconciliation
 - MIS Reporting
-- Data Validation
-- Audit Support
-- Process Analysis
+- Variance & KPI Analysis
+- Data Validation & Audit Support
+- Process Improvement
+
+### Data Analytics
+- Advanced Excel (Power Query, Pivot Tables, VLOOKUP, INDEX-MATCH)
+- SQL (MySQL — CTEs, Window Functions, Stored Procedures)
+- Power BI (DAX, Data Modeling, Time Intelligence)
+- Exploratory Data Analysis
 
 ### Tools
-- Excel
-- MySQL
-- Power BI
-- Tally ERP
-- PowerPoint
+Excel · Power Query · MySQL · Power BI · Tally ERP · SAP · PowerPoint
 
 ---
 
