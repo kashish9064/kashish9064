@@ -52,7 +52,6 @@ Excel · Power Query · MySQL · Power BI · Tally ERP · SAP · PowerPoint
 ## Top Languages
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kashish9064&layout=compact&theme=default&hide_border=true)
-
 ---
 
 ## Connect
